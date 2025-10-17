@@ -1,0 +1,224 @@
+/* ====== CONFIGURAÇÕES GERAIS ====== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif, sans-serif;
+}
+
+body {
+  color: #2c1e1e;
+  background-color: #fff8f0;
+}
+
+/* HEADER  */
+header {
+  position: fixed;
+  top: 0;
+  width: 100vw;
+  background-color: #b86b4b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 29px;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #ffe4c4;
+}
+
+/* SEÇÕES */
+.secao {
+  height: 100vh;
+  padding: 100px  60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+span{
+    color:red;
+}
+
+/* CORES DE FUNDO FORMATADAS PELO ID (#) DE CADA SEÇÃO*/
+
+
+#sobre { 
+  background-color: #fff8f0;
+}
+#discografia { 
+  background-color: #f4e1d2; 
+}
+#musicas { 
+  background-color: #faf3ea; 
+}
+#galeria { 
+  background-color: #f9e6d2; 
+}
+#contato { 
+  background-color: #f4d7c4; 
+}
+
+/* TÍTULOS */
+h2 {
+  font-size: 35px; 
+  color: #472d2d;
+  border-bottom: 3px solid #b86b4b;
+  
+  margin-bottom: 5px;
+}
+
+/*  SOBRE*/
+.sobre-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.sobre-container img {
+  width: 500px;
+  
+ 
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.sobre-container figcaption {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.texto p {
+  margin-bottom: 15px;
+
+}
+
+
+/*  DISCOGRAFIA */
+.albuns {
+  display: flex;
+  justify-content: center;
+  /* espaço entre os albuns */
+  gap: 40px;
+  /* ajusta os albuns na tela para que fiquem separados corretamente */
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.album a {
+  text-decoration: none;
+  color: rgb(34, 0, 0);
+}
+
+.album img {
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+}
+
+.album img:hover {
+  transform: scale(1.05);
+}
+
+.album p {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/*  SEÇÃO DAS MÚSICAS */
+#musicas ul {
+  list-style: none;
+}
+
+#musicas li {
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  
+}
+
+
+#musicas p {
+  font-style: italic;
+  color: #5b3a29;
+  margin-top: 5px;
+}
+
+/*SEÇÃO DA GALERIA */
+.fotos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.fotos figure {
+  width: 300px;
+  text-align: center;
+}
+
+.fotos img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.fotos img:hover {
+  transform: scale(1.05);
+}
+
+.fotos figcaption {
+  font-size: 14px; 
+  margin-top: 5px;
+  color: #333;
+}
+
+/*SEÇÃO DO CONTATO*/
+#contato input {
+  margin-top: 20px;
+  padding: 10px 15px;
+  width: 300px;
+  border: 2px solid #b86b4b;
+  border-radius: 10px;
+  font-size: 16px; 
+}
+
+#contato p {
+  margin-top: 10px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #b86b4b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px; 
+}
